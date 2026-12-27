@@ -1,0 +1,1 @@
+Feature 4: Password Reset. This feature allows users to reset forgotten passwords through their registered email address.

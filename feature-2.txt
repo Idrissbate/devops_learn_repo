@@ -1,0 +1,1 @@
+Feature 2: User Login. This feature allows registered users to log in using their email address and password.

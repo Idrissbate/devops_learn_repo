@@ -1,0 +1,1 @@
+Feature 5: User Logout. This feature allows users to securely log out of their accounts.

@@ -1,0 +1,1 @@
+Feature 1: User Registration. This feature allows new users to create an account using their name, email address, and password.
